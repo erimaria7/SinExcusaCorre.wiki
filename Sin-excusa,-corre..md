@@ -1,0 +1,3 @@
+No negociamos con el clima. Ajustamos la capa correcta.
+“Sin excusa, corre” busca proveer información para persuadir al usuario a ver el factor clima como un elemento donde la respuesta personal está bajo su control, y a la cual obtiene propuestas para enfrentar mediante la ropa adecuada (atuendo o “outfit”). Presenta la información y provee una perspectiva del clima durante el tiempo de sesión escogido por el usuario, reduciendo la ansiedad ante factores de clima cambiantes e impulsando al corredor a salir a la calle y disfrutar una sesión de running, dando irrelevancia a la “favorabilidad” del clima.
+
